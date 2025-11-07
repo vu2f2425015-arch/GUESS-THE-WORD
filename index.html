@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Word Guess Battle</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>⚔️ Word Guess Battle ⚔️</h1>
+
+    <div id="setup">
+      <h2>Player 1: Enter a Secret Word</h2>
+      <input type="password" id="secretWord" placeholder="Enter a word">
+      <button onclick="startGame()">Start Game</button>
+    </div>
+
+    <div id="game" class="hidden">
+      <h2>Player 2: Guess the Word!</h2>
+      <p id="displayWord"></p>
+
+      <input type="text" id="guessInput" maxlength="1" placeholder="Enter a letter">
+      <button onclick="makeGuess()">Guess</button>
+
+      <p id="message"></p>
+      <p>Wrong guesses: <span id="wrongGuesses">0</span> / 6</p>
+      <button class="restart hidden" onclick="restartGame()">Restart</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
